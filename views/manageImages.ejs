@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RPi manageImages</title>
+  <!-- Font Awesome -->
+  <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"> -->
+  <link rel="stylesheet" href="/cdn/fontawesome/css/all.min.css">
+  <!-- SweetAlert2 -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> -->
+  <script src="/cdn/sweetalert2.all.min.js"></script>
+
+  <!--  -->
+  <link rel="stylesheet" href="/css/utils.css">
+  <link rel="stylesheet" href="/css/toast.css">
+  <link rel="stylesheet" href="/css/tableFix1col.css">
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/flexNew.css">
+  <link rel="stylesheet" href="/css/manageImages.css">
+</head>
+<body>
+
+  <!--  -->
+  <header class="header-title">
+    <h3 class="fc-white">จัดการรูปภาพที่จับจากกล้อง</h3>
+  </header>
+  
+  <main>
+    
+
+    <div id="imagesCtn">
+
+       <div id="tableCtn" class="table-ctn">
+
+          <table>
+
+            <colgroup>
+              <col style="width: 1%;">
+              <col style="width: auto;">
+              <col style="width: auto;">
+              <col style="width: 1%;">
+            </colgroup>
+            <thead>
+              <tr>
+                <th class="bt bb bl br"><i class="fas fa-eye"></i></th>
+                <th class="bt bb bl br">ชื่อไฟล์</th>
+                <th class="bt bb bl br">วันที่สร้าง</th>
+                <th class="bt bb bl br"><i class="fas fa-trash"></i></th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <% imagesStats.forEach(function(image) { %>
+              <tr>
+                <td class="bt bb bl" data-filename="<%= image.filename %>">
+                  <button class="btn btn-sm bg-view clickable btn-view-image" title="ดูภาพนี้">
+                    <i class="fas fa-eye" data-filename="<%= image.filename %>"></i>
+                  </button>
+                </td>
+                <td class="bt bb bl pd-l-s"><%= image.filename %></td>
+                <td class="bt bb bl pd-l-s"><%= image.createdAt.toLocaleString() %></td>
+                <td class="ba" data-filename="<%= image.filename %>">
+                  <button class="btn btn-sm bg-red clickable btn-delete-image" title="ลบภาพนี้">
+                    <i class="fas fa-trash"></i>
+                  </button>
+                </td>
+              </tr>
+            <% }); %>
+
+      </table>
+      
+    </div>
+  </main>
+
+  <script>
+    const PATH_DELETE = '<%= PATH_DELETE %>';
+    const PATH_VIEW = '<%= PATH_VIEW %>';
+  </script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/manageImages.js"></script>
+</body>
+</html>

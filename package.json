@@ -6,7 +6,6 @@
   "scripts": {
     "start": "bun run app.ts",
     "start-pi": "sudo /home/wasankds/.bun/bin/bun run app.ts",
-
     "dev": "bun run --watch app.ts",
     "find": "tasklist | findstr bun",
     "kill-win": "taskkill /f /im bun.exe",
@@ -14,7 +13,8 @@
     "kill-linux": "pkill -9 bun"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "@types/luxon": "^3.7.1"
   },
   "peerDependencies": {
     "typescript": "^5"
@@ -22,6 +22,7 @@
   "dependencies": {
     "@types/express": "^5.0.5",
     "ejs": "^3.1.10",
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "luxon": "^3.7.2"
   }
 }
