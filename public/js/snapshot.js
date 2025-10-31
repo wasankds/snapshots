@@ -12,7 +12,7 @@ if(snapshotBtn){
         if(!ctn) return;
         ctn.innerHTML = ''; // ล้างเนื้อหาเก่า
     
-        console.log('Received image data, length:', response.image.length);
+        // console.log('Received image data, length:', response.image.length);
         // image: '/9j//gAQTGF2YzYxLjMzLjEwMgD/2wBDAAgEB
 
         const imgElement = document.createElement('img');
@@ -23,8 +23,6 @@ if(snapshotBtn){
           showToast('Invalid image data received', 'red');
           return;
         }
-        // imgElement.alt = 'Snapshot taken at ' + response.timestamp;
-        console.log(imgElement);
         imgElement.style.maxWidth = '100%';
         imgElement.style.display = 'block';        
         ctn.appendChild(imgElement);
