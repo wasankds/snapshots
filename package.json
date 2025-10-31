@@ -1,0 +1,27 @@
+{
+  "name": "snapimagefromrtspcam",
+  "module": "app.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run app.ts",
+    "start-pi": "sudo /home/wasankds/.bun/bin/bun run app.ts",
+
+    "dev": "bun run --watch app.ts",
+    "find": "tasklist | findstr bun",
+    "kill-win": "taskkill /f /im bun.exe",
+    "kill-mac": "pkill -9 bun",
+    "kill-linux": "pkill -9 bun"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.5",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}

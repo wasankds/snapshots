@@ -1,0 +1,16 @@
+body {
+  background-color: #333;
+}
+main {
+  margin: 3px;  
+}
+
+
+.snapshotContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+
+  width: 100%;
+}
