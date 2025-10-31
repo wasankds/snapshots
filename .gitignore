@@ -39,6 +39,3 @@ snapshots/
 *.jpeg
 *.png
 *.gif
-
-# CDN libraries and vendor files
-public/cdn/
