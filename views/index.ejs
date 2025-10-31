@@ -5,14 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>RPi Snapshot</title>
   <link rel="stylesheet" href="/css/utils.css">
+  <link rel="stylesheet" href="/css/fonts.css">
   <link rel="stylesheet" href="/css/toast.css">
+  <link rel="stylesheet" href="/css/alink.css">
   <link rel="stylesheet" href="/css/snapshot.css">
 </head>
 <body>
 
   <!--  -->
+  <header class="header-title">
+    <button class="btn btn-sm bg-green bdr5 clickable" id="snapshotBtn">จับภาพ</button>
+    <a class="fc-white mg-l-xl fs-sn" href="<%= PATH_MANAGE_IMAGES %>">จัดการรูปภาพ</a>
+  </header>
+
   <main>
-    <button id="snapshotBtn">จับภาพ</button>
     <div id="snapshotCtn"></div>
   </main>
 

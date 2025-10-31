@@ -11,7 +11,7 @@ body{
 .header-title{
   margin: 0 auto;
   padding: 7px 0;
-  border-bottom: 3px solid #333;
+  /* border-bottom: 3px solid #333; */
   border-radius: 0;
 }
 

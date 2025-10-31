@@ -1,26 +1,55 @@
-body {
-  background-color: #333;
+/* ออกแบบสำหรับหน้าจอขนาดเล็กเป็นหลัก  */
+html{ 
+  color:blue;
 }
-main {
-  margin: 3px;  
+body{    
+  margin: auto;
+  font-size: 15px;
+  background-color: #555;
 }
 
-#snapshotBtn{
-  padding: 5px 10px;
-  font-size: 16px;
-  background-color: #4CAF50;
-  color: white;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-  margin-bottom: 20px;
+.header-title{
+  margin: 0 auto;
+  padding: 7px 0;
+  /* border-bottom: 3px solid #333; */
+  border-radius: 0;
+}
+
+main{
+  width: 100%;
+  margin: auto;
+  background-color: white;
+  border-radius: 0;
 }
 
 .snapshotContainer{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin-bottom: 20px;
-
   width: 100%;
+}
+
+
+/**************** จอขนาดกลาง ****************/
+@media screen and (min-width: 768px) {
+  html{  font-size: 15px;  }
+  
+  .header-title{ border-radius: 7px 7px 0 0; }
+  main {
+    margin: 0 auto;
+    border-radius: 0 0 7px 7px;
+  }
+
+  header,
+  nav,
+  main {
+    max-width: 768px;
+  }
+}
+
+
+/**************** จอขนาดใหญ่ ****************/
+@media screen and (min-width: 1000px) {
+  html{  font-size: 16px;  }
+
+  header,
+  nav,
+  main { max-width: 1000px; }
 }
